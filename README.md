@@ -151,4 +151,4 @@ Tlalix redefine el envío de remesas con una experiencia simple, segura y transp
 <p align="center">
   <b>“Sigo contigo, aunque no esté ahí.”</b><br>
 
- <img width="1920" height="1080" alt="Red and 
+
